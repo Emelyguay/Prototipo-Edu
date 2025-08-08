@@ -1,10 +1,11 @@
 
 services:
   pagina-web:
-    # AÑADE ESTA LÍNEA:
+
    
     build: .
     container_name: mi_pagina_web_prod
     ports:
       - "8080:80"
+
     restart: always
